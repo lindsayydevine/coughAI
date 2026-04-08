@@ -1,0 +1,16 @@
+# Environments
+.venv/
+venv/
+__pycache__/
+
+# Data (Too large for GitHub)
+master_dataset/
+organized_spectrograms/
+age_binned_spectrograms/
+public_dataset_SNR/
+public_dataset_SSL/
+
+# Audio/Large Files
+*.webm
+*.npy
+*.png
